@@ -1,0 +1,37 @@
+Manifest-Version: 1.0
+Main-Class: com.example.FGPC_HMS.FgpcHmsApplication
+Class-Path: jakarta.xml.bind-api-4.0.0.jar hibernate-core-6.1.6.Final.ja
+ r hibernate-commons-annotations-6.0.2.Final.jar spring-expression-6.0.4
+ .jar tomcat-embed-core-10.1.5.jar snakeyaml-1.33.jar spring-boot-starte
+ r-web-3.0.2.jar clojure-1.7.0-alpha4.jar logback-classic-1.4.5.jar spri
+ ng-security-crypto-6.0.1.jar hamcrest-2.2.jar jackson-databind-2.14.1.j
+ ar HikariCP-5.0.1.jar tomcat-embed-el-10.1.5.jar tomcat-embed-websocket
+ -10.1.5.jar classmate-1.5.1.jar spring-orm-6.0.4.jar spring-boot-starte
+ r-logging-3.0.2.jar hamcrest-core-2.2.jar byte-buddy-1.12.22.jar jandex
+ -2.4.2.Final.jar HttpServletRequestX-0.1.jar jjwt-jackson-0.11.5.jar sp
+ ring-aop-6.0.4.jar istack-commons-runtime-4.1.1.jar jakarta.inject-api-
+ 2.0.0.jar servlet-api-3.0-alpha-1.jar jackson-datatype-jdk8-2.14.1.jar 
+ jaxb-runtime-4.0.1.jar spring-data-commons-3.0.1.jar jakarta.validation
+ -api-3.0.2.jar spring-boot-starter-aop-3.0.2.jar log4j-api-2.19.0.jar s
+ pring-boot-starter-validation-3.0.2.jar jackson-annotations-2.14.1.jar 
+ jakarta.annotation-api-2.1.1.jar super-simple-window-0.1.1.jar mockito-
+ all-1.9.5-rc1.jar spring-boot-starter-json-3.0.2.jar jakarta.persistenc
+ e-api-3.1.0.jar spring-web-6.0.4.jar spring-jcl-6.0.4.jar spring-jdbc-6
+ .0.4.jar javax.inject-1.jar jackson-datatype-jsr310-2.14.1.jar spring-b
+ oot-autoconfigure-3.0.2.jar spring-boot-starter-3.0.2.jar spring-securi
+ ty-core-6.0.1.jar spring-security-web-6.0.1.jar jackson-module-paramete
+ r-names-2.14.1.jar spring-boot-starter-jdbc-3.0.2.jar spring-boot-start
+ er-security-3.0.2.jar lombok-1.18.24.jar jakarta.activation-api-2.1.1.j
+ ar aspectjweaver-1.9.19.jar spring-tx-6.0.4.jar logback-core-1.4.5.jar 
+ hibernate-validator-8.0.0.Final.jar spring-security-config-6.0.1.jar ao
+ palliance-1.0.jar spring-context-6.0.4.jar antlr4-runtime-4.10.1.jar sl
+ f4j-api-2.0.6.jar spring-boot-starter-tomcat-3.0.2.jar jjwt-impl-0.11.5
+ .jar spring-boot-3.0.2.jar jackson-core-2.14.1.jar angus-activation-1.0
+ .0.jar log4j-to-slf4j-2.19.0.jar jakarta.transaction-api-2.0.1.jar spri
+ ng-webmvc-6.0.4.jar jaxb-core-4.0.1.jar guice-3.0.jar spring-aspects-6.
+ 0.4.jar jboss-logging-3.5.0.Final.jar spring-beans-6.0.4.jar junit-dep-
+ 4.8.1.jar micrometer-observation-1.10.3.jar jjwt-api-0.11.5.jar jul-to-
+ slf4j-2.0.6.jar micrometer-commons-1.10.3.jar spring-core-6.0.4.jar mys
+ ql-connector-j-8.0.32.jar spring-boot-starter-data-jpa-3.0.2.jar txw2-4
+ .0.1.jar spring-data-jpa-3.0.1.jar
+

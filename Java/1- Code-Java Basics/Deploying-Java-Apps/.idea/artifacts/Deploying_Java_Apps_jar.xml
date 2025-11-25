@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Deploying-Java-Apps:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Deploying_Java_Apps_jar</output-path>
+    <root id="archive" name="Deploying-Java-Apps.jar">
+      <element id="module-output" name="Deploying-Java-Apps" />
+    </root>
+  </artifact>
+</component>

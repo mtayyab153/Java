@@ -1,0 +1,1 @@
+insert into `account_user`  values ('3', 'c@c.com', 'hello', 'app', 'password', 'USER');

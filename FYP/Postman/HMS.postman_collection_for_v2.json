@@ -1,0 +1,491 @@
+{
+	"info": {
+		"_postman_id": "aa8d3930-63d7-44ab-b759-95d7ffe4c6a1",
+		"name": "HMS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "AddPatient",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"test10\",\n    \"date_of_birth\": \"2005-03-19\",\n    \"father_name\": \"test_f\",\n    \"cnic\": \"1720112345678\",\n    \"address\": \"12345abcde\",\n    \"contact_no\": \"03101234567\",\n    \"gender\": \"Male\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_Patient",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"mrn\": 1,\n    \"name\": \"test10\",\n    \"date_of_birth\": \"2005-03-19\",\n    \"father_name\": \"test_f\",\n    \"cnic\": \"1720112345678\",\n    \"address\": \"12345abcde\",\n    \"contact_no\": \"03101234567\",\n    \"gender\": \"Male\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/update_Patient",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"update_Patient"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "search_patient",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"mrn\": 1\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/search_patient",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"search_patient"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "check_valid_in_family_auto_Removal",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/check_valid_in_family",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"check_valid_in_family"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "search_family",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/search_family?id=1",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"search_family"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create_new_family",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/create_new_family?mrn=1&organization_title=General",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"create_new_family"
+					],
+					"query": [
+						{
+							"key": "mrn",
+							"value": "1"
+						},
+						{
+							"key": "organization_title",
+							"value": "General"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add_in_family",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/add_in_family?mrn=2&family_id=1&relation=Son",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"add_in_family"
+					],
+					"query": [
+						{
+							"key": "mrn",
+							"value": "2"
+						},
+						{
+							"key": "family_id",
+							"value": "1"
+						},
+						{
+							"key": "relation",
+							"value": "Son"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "remove_from_family",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/remove_from_family?mrn=1&family_id=1",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"remove_from_family"
+					],
+					"query": [
+						{
+							"key": "mrn",
+							"value": "1"
+						},
+						{
+							"key": "family_id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "check_valid_in_family",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/check_valid_in_family",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"check_valid_in_family"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List_organization",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/list_organization",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"list_organization"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create_organization",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/create_organization?title=Govt",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"create_organization"
+					],
+					"query": [
+						{
+							"key": "title",
+							"value": "Govt"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Changing_organization",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "password",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "user",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/changing_organization?mrn=1&organization_title=Govt",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"changing_organization"
+					],
+					"query": [
+						{
+							"key": "mrn",
+							"value": "1"
+						},
+						{
+							"key": "organization_title",
+							"value": "Govt"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
